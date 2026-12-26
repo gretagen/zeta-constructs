@@ -58,6 +58,7 @@ return {
   { name = "libepoxy", version = "1.5.10-3", summary = "OpenGL/EGL function pointer resolution library" },
   { name = "libgee", version = "0.20.8", summary = "GObject collection framework (gee-0.8, Vala bindings)" },
   { name = "libgnomekbd", version = "1:3.28.1-1", summary = "Keyboard management library (libgnomekbd)" },
+  { name = "libgsf", version = "1.14.62", summary = "I/O abstraction library for structured file formats" },
   { name = "libkdcraw", version = "26.12.0", summary = "KDE wrapper library around libraw for RAW files" },
   { name = "libmypaint", version = "1.6.1", summary = "MyPaint brushstroke rendering library" },
   { name = "libogg", version = "1.3.6", summary = "Ogg bitstream container library" },
