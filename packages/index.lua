@@ -76,6 +76,7 @@ return {
   { name = "minizip", version = "1:1.4-1", summary = "Mini zip/unzip library (Arch binary)" },
   { name = "mpg123", version = "1.33.7", summary = "MPEG audio decoder library and player" },
   { name = "nacelle", version = "3.1.9", summary = "Haliade declarative definition system and house management (nacelle)" },
+  { name = "nemo", version = "6.8.7", summary = "File manager for Cinnamon (Nautilus fork)" },
   { name = "niri", version = "26.04", summary = "Scrollable-tiling Wayland compositor" },
   { name = "nvidia-cuda-libs", version = "620.70.06", summary = "NVIDIA CUDA driver libraries (libcuda, nvvm, ptxjit)" },
   { name = "opencolorio", version = "2.6.0", summary = "Color management framework for visual effects" },
