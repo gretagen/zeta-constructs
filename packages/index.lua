@@ -134,6 +134,7 @@ return {
   { name = "wlr-randr", version = "0.5.0-1", summary = "Utility to manage outputs of a Wayland compositor (Arch binary)" },
   { name = "wlsunset", version = "0.4.0-1", summary = "Day/night gamma adjustments for Wayland compositors (Arch binary)" },
   { name = "wtype", version = "0.4-2", summary = "xdotool type for wayland (Arch binary)" },
+  { name = "xapp", version = "3.4.5", summary = "Common library for the X-Apps project (xapp)" },
   { name = "xapp-symbolic-icons", version = "1.1.2", summary = "Symbolic icons for GTK applications and projects" },
   { name = "xcb", version = "1.17.0", summary = "X C Bindings stack (metapackage): protocol, core library, utilities" },
   { name = "xdg-desktop-portal-kde", version = "6.3.6", summary = "KDE backend for xdg desktop portals (chooser, screencast)" },
