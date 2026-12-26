@@ -4,6 +4,7 @@ return {
   { name = "aml", version = "1.0.0-1", summary = "Another Main Loop, async event loop library (Arch binary)" },
   { name = "ani-cli", version = "5.2", summary = "CLI to browse and watch anime (shell script)" },
   { name = "anipaper", version = "2022.11.07", summary = "X11+SDL2 animated wallpaper setter and video player" },
+  { name = "autoconf-archive", version = "2024.10.16", summary = "Collection of freely re-usable Autoconf macros" },
   { name = "ayatana-ido", version = "0.10.4-1", summary = "Ayatana indicator IDO library (Arch binary)" },
   { name = "berry", version = "0.1.13", summary = "Healthy, bite-sized X11 window manager" },
   { name = "bluedevil", version = "6.3.6", summary = "Bluetooth management for Plasma (KCM and kded daemon)" },
