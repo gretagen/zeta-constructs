@@ -144,7 +144,7 @@ return {
   { name = "xhost", version = "1.0.10", summary = "X server access control program" },
   { name = "xsimd", version = "14.3.0", summary = "C++ wrappers for SIMD intrinsics (headers only)" },
   { name = "yaml-cpp", version = "0.8.0", summary = "YAML parser and emitter library for C++" },
-  { name = "zeta", version = "2.8-8", summary = "Zeta package manager for Haliade system" },
+  { name = "zeta", version = "2.8-9", summary = "Zeta package manager for Haliade system" },
   { name = "zug", version = "0.1.2", summary = "Transducers for C++ (headers only)" },
   { name = "zxing-cpp", version = "2.3.0", summary = "Barcode image reader/writer library (ZXing-C++)" },
 }
