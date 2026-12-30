@@ -155,7 +155,7 @@ return {
   { name = "xhost", version = "1.0.10", summary = "X server access control program", file_hash = "3f93e3ab6beb4421f9c60ecffc8bb626cdcb2873e36567d540a4d04ea0495db6" },
   { name = "xsimd", version = "14.3.0", summary = "C++ wrappers for SIMD intrinsics (headers only)", file_hash = "38ca1a3dfbf04e148f56ec3ac42f5136d850b265128bd816c0cc7b052a3f410d" },
   { name = "yaml-cpp", version = "0.8.0", summary = "YAML parser and emitter library for C++", file_hash = "5debeb84f2df9f1b1f8e28fded26a943288032a4147858ea7aab7c9b3c0fdf11" },
-  { name = "zeta", version = "2.8-12", summary = "Zeta package manager for Haliade system", file_hash = "4a2cd2fb69a3d6569047dc5441f100661eaec15e33abd5125ef6a8c2644497b5" },
+  { name = "zeta", version = "2.8-13", summary = "Zeta package manager for Haliade system", file_hash = "d230c2afd2a277090cfc62cd1a20b7315b8fe492e63a560a077ced278c3b901d" },
   { name = "zug", version = "0.1.2", summary = "Transducers for C++ (headers only)", file_hash = "678ecef6faade65c60daae4de104e5789b8adb5754208d96c8d68afb48cf8bf3" },
   { name = "zxing-cpp", version = "2.3.0", summary = "Barcode image reader/writer library (ZXing-C++)", file_hash = "05a1d4dad540770a0b21627b9819059aa211784c49a8f0225baf64732b8a7e01" },
 }
