@@ -30,7 +30,7 @@ return {
   { name = "flac", version = "1.5.0", summary = "Free Lossless Audio Codec library and tools", file_hash = "8c06f88ac5d2a54602925d69db37384ee4dd8a140c94aa7a2053d133fed8309e" },
   { name = "fluidsynth", version = "2.6.4", summary = "SoundFont2 software synthesizer library", file_hash = "a5b1d3eb7a189f9a48d332bfd93da3d0dc7583270b356bce45588b7c9e308738" },
   { name = "fortnite-requirements", version = "1.1.0", summary = "Metapackage: EAC boot chain + service to run Fortnite", file_hash = "86580ffe00fe325a5cbb8f46b6a8a9cb13abdb71b15d81be1e1b44bedce27079" },
-  { name = "foundation", version = "0.3.1", summary = "Haliade system deployment tool (tower, capture, harness)", file_hash = "c8e24b428c2e0137f8126e3fc3d39cd4e5d32d5be94a77959754d57dae36b9ae" },
+  { name = "foundation", version = "0.3.2", summary = "Haliade system deployment tool (tower, capture, harness, ladder)", file_hash = "a75273371083bd9179439e5152a42ba1fd21b86a35d98d4ccffd9c43e3172834" },
   { name = "fuzzel", version = "1.15.0", summary = "App launcher and fuzzy finder for Wayland", file_hash = "f93f13673a528c1ee270aad5e9109262384eecbcc14335204a369b307a6ce7e4" },
   { name = "fzf", version = "0.74.4", summary = "Command-line fuzzy finder", file_hash = "6e18542e274bc6361654b2d6cb23f6dd94c9a5b47a5217272534cffb9a45d72e" },
   { name = "gdisk", version = "1.0.10", summary = "GPT fdisk text-mode partitioning tool (gdisk, sgdisk, cgdisk, fixparts)", file_hash = "05d52c1300bb03da27f50543a547719e417d1c198abf9ba2f2a3aaf78105dab4" },
