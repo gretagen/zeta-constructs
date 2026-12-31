@@ -103,6 +103,7 @@ return {
   { name = "python-argcomplete", version = "3.9.3", summary = "Shell completion for argparse (Python module)", file_hash = "f7badf1691946f3fafae9dbf98a63c007fba2a2c8ec15c7dd35756db11811069" },
   { name = "python-cairo", version = "1.29.2", summary = "Python bindings for cairo", file_hash = "e7d200827a4731462feb824524954938242385d9505364e04711028fad8e1e72" },
   { name = "python-filelock", version = "4.7.0", summary = "Cross-platform file locking library (Python module)", file_hash = "881492840369eef73808b105ac35f49fb420c610851581cb0d3e68f83cb1127f" },
+  { name = "python-fonttools", version = "4.69.1", summary = "Library to manipulate font files from Python (ttx)", file_hash = "bae3b1353d2348ea5fc2763e66be6a615acdf2b789ecd5bcaca3891edf3b1dd9" },
   { name = "python-packaging", version = "26.4", summary = "Core utilities for Python packages (packaging)", file_hash = "0f0b557d696c1a31d16b3d53b8ef0aa6faf1e7b61830718adb751d578166f3fc" },
   { name = "python-pyqt6", version = "6.12.2-1", summary = "Python bindings for Qt 6 (PyQt6, Arch binary)", file_hash = "67f28826edfe2d5d3b1792dd04c4002dac09b27b204be838fb522b7f31923a71" },
   { name = "python-pyqt6-sip", version = "13.13.2-1", summary = "SIP bindings runtime for PyQt6 (Python module, Arch binary)", file_hash = "5f1a4247055ec96ddc4701ed52da5bb597d3a8b14ffe7b34948e186cfa068613" },
