@@ -37,6 +37,7 @@ return {
   { name = "glm", version = "1.0.3", summary = "OpenGL Mathematics (header-only)", file_hash = "f1fc7ce457e28969b9d644ea0e73fd1d7b52049a19d2990ad36f2452636fd00a" },
   { name = "gnome-control-center", version = "51.1", summary = "GNOME Settings (control center)", file_hash = "47355f593f821bb672152f2847824619d2ca9e460ef5f58ae1462c257abc24fb" },
   { name = "gnu-efi", version = "4.0.4", summary = "GNU EFI development toolchain", file_hash = "1eb0e556f65e8c9e6524697bc1b6b1e9e81129695d23ec9cb0f83411b0c2eb66" },
+  { name = "golang", version = "1.27.5", summary = "Go compiler and standard toolchain", file_hash = "18d0ad80a658583df22eac54716d75b79edb2baaac96c5bde5c5966712df0a32" },
   { name = "gsl", version = "2.9", summary = "GNU Scientific Library (numerics)", file_hash = "e93dc1f7b05d1946368c79f8277a4de1056a3a3f5d493657ae58a1fee5733eda" },
   { name = "gst-plugins-good", version = "1.28.7", summary = "GStreamer 'good' plugins (mature, permissive license)", file_hash = "eed5dde56bbde639ef91fbafc5ae3f739059dfac2b49d71cdd179b8757df5a50" },
   { name = "gtk4-layer-shell", version = "1.3.0", summary = "GTK4 Wayland layer-shell and session-lock bindings", file_hash = "ebf3bb4cefbc0edd67acdd96ba4e885dde21706c3399260d22264509205b19bd" },
